@@ -107,11 +107,10 @@ footer.deferred-section{contain-intrinsic-size:320px;}
 /* ── GALLERY ── */
 #gallery{background:var(--petal);}
 .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
-.g-item{border-radius:14px;overflow:hidden;background:white;border:1px solid rgba(242,168,184,0.28);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:20px 8px;}
+.g-item{border-radius:14px;overflow:hidden;background:white;border:1px solid rgba(242,168,184,0.28);box-shadow:0 3px 14px rgba(212,96,122,0.08);}
 .g-item.tall{aspect-ratio:2/3;}
 .g-item.sq{aspect-ratio:1/1;}
-.g-item svg{opacity:0.28;}
-.g-item p{font-family:'Cormorant Garamond',serif;font-size:9px;font-weight:600;letter-spacing:0.18em;color:var(--blush-dark);opacity:0.55;text-align:center;}
+.g-item img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;}
 
 /* ── RSVP ── */
 #rsvp{background:white;position:relative;overflow:hidden;}
@@ -363,14 +362,15 @@ footer{background:var(--soft);padding:60px 20px;text-align:center;border-top:1px
       <hr class="r"/>
     </div>
     <div class="g-grid reveal">
-      <div class="g-item tall"><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="12" r="6" stroke="#F2A8B8" stroke-width="1"/><path d="M6 30c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#F2A8B8" stroke-width="1"/></svg><p>RASM QO'SHILADI</p></div>
-      <div class="g-item sq"><svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="3" y="5" width="24" height="20" rx="2" stroke="#F2A8B8" stroke-width="1"/><circle cx="15" cy="15" r="5" stroke="#F2A8B8" stroke-width="1"/></svg><p>RASM</p></div>
-      <div class="g-item sq"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M13 2L16 9L23 9L18 14L20 21L13 17L6 21L8 14L3 9L10 9Z" stroke="#F2A8B8" stroke-width="1" fill="none"/></svg><p>RASM</p></div>
-      <div class="g-item sq"><svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="3" y="5" width="24" height="20" rx="2" stroke="#F2A8B8" stroke-width="1"/><circle cx="15" cy="15" r="5" stroke="#F2A8B8" stroke-width="1"/></svg><p>RASM</p></div>
-      <div class="g-item tall"><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="12" r="6" stroke="#F2A8B8" stroke-width="1"/><path d="M6 30c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#F2A8B8" stroke-width="1"/></svg><p>RASM QO'SHILADI</p></div>
-      <div class="g-item sq"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M13 2L16 9L23 9L18 14L20 21L13 17L6 21L8 14L3 9L10 9Z" stroke="#F2A8B8" stroke-width="1" fill="none"/></svg><p>RASM</p></div>
+      <figure class="g-item tall"><img src="images/0H1A8035.JPG" alt="Xamidullo va Mukhtarsar to'y surati 1" loading="lazy" decoding="async"></figure>
+      <figure class="g-item sq"><img src="images/0H1A8008.JPG" alt="Xamidullo va Mukhtarsar to'y surati 2" loading="lazy" decoding="async"></figure>
+      <figure class="g-item sq"><img src="images/0H1A7895.JPG" alt="Xamidullo va Mukhtarsar to'y surati 3" loading="lazy" decoding="async"></figure>
+      <figure class="g-item sq"><img src="images/0H1A7836.JPG" alt="Xamidullo va Mukhtarsar to'y surati 4" loading="lazy" decoding="async"></figure>
+      <figure class="g-item tall"><img src="images/0H1A8046.JPG" alt="Xamidullo va Mukhtarsar to'y surati 5" loading="lazy" decoding="async"></figure>
+      <figure class="g-item sq"><img src="images/IMAGE%202026-03-31%2014:58:49.jpg" alt="Xamidullo va Mukhtarsar to'y surati 6" loading="lazy" decoding="async"></figure>
+      <figure class="g-item sq"><img src="images/IMAGE%202026-03-31%2014:58:58.jpg" alt="Xamidullo va Mukhtarsar to'y surati 7" loading="lazy" decoding="async"></figure>
     </div>
-    <p class="reveal" style="text-align:center;margin-top:20px;font-size:14px;color:var(--muted);font-style:italic;">To'ydan keyin rasmlar qo'shiladi 📸</p>
+    <p class="reveal" style="text-align:center;margin-top:20px;font-size:14px;color:var(--muted);font-style:italic;">To'y rasmlaridan lavhalar 📸</p>
   </div>
 </section>
 
