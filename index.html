@@ -112,24 +112,6 @@ footer.deferred-section{contain-intrinsic-size:320px;}
 .g-item.sq{aspect-ratio:1/1;}
 .g-item img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;}
 
-/* ── RSVP ── */
-#rsvp{background:white;position:relative;overflow:hidden;}
-#rsvp::after{content:'';position:absolute;bottom:-80px;left:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(200,216,192,0.22) 0%,transparent 70%);pointer-events:none;}
-.rsvp-form{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:18px;position:relative;z-index:1;}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.form-group{display:flex;flex-direction:column;gap:6px;}
-.form-group label{font-family:'Cormorant Garamond',serif;font-size:9px;font-weight:600;letter-spacing:0.25em;color:var(--blush-dark);}
-.form-group input,.form-group select,.form-group textarea{background:var(--soft);border:1px solid rgba(212,96,122,0.2);border-radius:10px;padding:12px 14px;color:var(--text);font-family:'Cormorant Garamond',serif;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s;width:100%;}
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--blush-dark);box-shadow:0 0 0 3px rgba(212,96,122,0.08);background:white;}
-.form-group input::placeholder,.form-group textarea::placeholder{color:var(--muted);opacity:0.6;}
-.form-group textarea{resize:vertical;min-height:88px;}
-.btn-rsvp{font-family:'Cormorant Garamond',serif;font-size:12px;font-weight:600;letter-spacing:0.25em;color:white;background:var(--blush-dark);border:none;padding:16px 44px;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;border-radius:50px;align-self:center;margin-top:8px;box-shadow:0 4px 20px rgba(212,96,122,0.3);}
-.btn-rsvp:hover{background:#c05570;transform:translateY(-2px);box-shadow:0 6px 28px rgba(212,96,122,0.4);}
-.rsvp-ok{display:none;text-align:center;padding:48px 20px;}
-.rsvp-ok .icon{font-size:36px;margin-bottom:12px;}
-.rsvp-ok p{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;font-weight:600;color:var(--text);margin-bottom:10px;}
-.rsvp-ok .ameen{font-family:'Amiri',serif;font-size:26px;color:var(--gold);display:block;}
-
 /* ── FOOTER ── */
 footer{background:var(--soft);padding:60px 20px;text-align:center;border-top:1px solid rgba(242,168,184,0.22);}
 .ft-names{font-family:'Great Vibes',cursive;font-size:clamp(32px,6vw,56px);color:var(--text);margin-bottom:6px;}
@@ -155,7 +137,6 @@ footer{background:var(--soft);padding:60px 20px;text-align:center;border-top:1px
 }
 
 @media(max-width:600px){
-  .form-row{grid-template-columns:1fr}
   .g-grid{grid-template-columns:1fr 1fr}
   .timeline::before{left:16px;transform:none}
   .tl-item,.tl-item:nth-child(even){flex-direction:row}
@@ -375,40 +356,6 @@ footer{background:var(--soft);padding:60px 20px;text-align:center;border-top:1px
   </div>
 </section>
 
-<!-- ═══ RSVP ═══ -->
-<section id="rsvp" class="deferred-section">
-  <div class="sec">
-    <span class="s-tag reveal">TASHRIF</span>
-    <h2 class="s-title reveal">Kelishingizni tasdiqlang</h2>
-    <div class="petal-hr reveal">
-      <hr/>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="2.5" fill="#F2A8B8"/><ellipse cx="8" cy="3" rx="1.8" ry="3.5" fill="#FFD0DC" opacity="0.85"/><ellipse cx="13" cy="5.5" rx="1.8" ry="3.5" fill="#F2A8B8" opacity="0.75" transform="rotate(60,13,5.5)"/><ellipse cx="13" cy="10.5" rx="1.8" ry="3.5" fill="#FFD0DC" opacity="0.75" transform="rotate(120,13,10.5)"/><ellipse cx="8" cy="13" rx="1.8" ry="3.5" fill="#F2A8B8" opacity="0.85" transform="rotate(180,8,13)"/><ellipse cx="3" cy="10.5" rx="1.8" ry="3.5" fill="#FFD0DC" opacity="0.75" transform="rotate(-120,3,10.5)"/><ellipse cx="3" cy="5.5" rx="1.8" ry="3.5" fill="#F2A8B8" opacity="0.75" transform="rotate(-60,3,5.5)"/></svg>
-      <hr class="r"/>
-    </div>
-    <form class="rsvp-form reveal" id="rsvpForm">
-      <div class="form-row">
-        <div class="form-group"><label>ISMINGIZ</label><input type="text" placeholder="To'liq ismingiz" required></div>
-        <div class="form-group"><label>TELEFON</label><input type="tel" placeholder="+998 XX XXX XX XX"></div>
-      </div>
-      <div class="form-row">
-        <div class="form-group"><label>QAYSI KUNI</label>
-          <select><option value="">Kunni tanlang</option><option>11 Aprel — Birinchi kun</option><option>12 Aprel — Ikkinchi kun</option><option>Ikki kun ham</option></select>
-        </div>
-        <div class="form-group"><label>MEHMONLAR SONI</label>
-          <select><option>1 kishi</option><option>2 kishi</option><option>3–4 kishi</option><option>5 va undan ko'p</option></select>
-        </div>
-      </div>
-      <div class="form-group"><label>TABRIK SO'Z (IXTIYORIY)</label><textarea placeholder="Yangi oilaga tilak yoki tabrikingiz..."></textarea></div>
-      <button type="submit" class="btn-rsvp">🌸 TASHRIF TASDIQLAYMAN</button>
-    </form>
-    <div class="rsvp-ok" id="rsvpOk">
-      <div class="icon">🌸</div>
-      <p>Rahmat! Sizni to'yda ko'rishdan xursand bo'lamiz.</p>
-      <span class="ameen">آمین يا رب العالمين</span>
-    </div>
-  </div>
-</section>
-
 <!-- ═══ FOOTER ═══ -->
 <footer class="deferred-section">
   <svg width="200" height="26" viewBox="0 0 200 26" fill="none" style="display:block;margin:0 auto 18px;opacity:0.45">
@@ -503,12 +450,6 @@ if('IntersectionObserver' in window){
   revealItems.forEach(el=>el.classList.add('vis'));
 }
 
-// RSVP
-document.getElementById('rsvpForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  this.style.display='none';
-  document.getElementById('rsvpOk').style.display='block';
-});
 </script>
 </body>
 </html>
